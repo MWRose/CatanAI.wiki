@@ -1,7 +1,6 @@
 # CatanAI
 
-## Original Goal
-### Implement a Catan-playing ai <br>
+### Original Goal: Implement a Catan-playing ai <br>
 ***What went well***
 * We were able to find a Java implementation of Catan with a configurable MCTS player which could be matched against different types of opponents.
 * Using this, we could run a variety of simulations to derive conclusions about MCTS we sought to determine, and visualize the trends we discovered in MatPlotLib in Python.
