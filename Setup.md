@@ -10,6 +10,7 @@ When cloning this repository, a few steps must be taken before running:
 * In the command line, run:
 ```python3 main.py```
 * When the simulations are complete, the data will be stored in a .CSV in the results folder, as well as displayed as a plot.
+* There are three included tests, iterations, exploration parameter, and minimum visits. Uncomment the corresponding line to run the tests, test_iterations is set by default
 
 **To run the genetic algorithm**
 * In main(), specify your desired ga parameters. 
